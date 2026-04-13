@@ -1,36 +1,85 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
 
-## Getting Started
+# ⚖️ Legal AI
 
-First, run the development server:
+![Category](https://img.shields.io/badge/Category-Scalable_Product-brightgreen?style=for-the-badge)
+![Stack](https://img.shields.io/badge/Stack-Next.js_16-blue?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
+
+> Your intelligent legal assistant — ask any legal question and get clear, instant AI-powered answers.
+
+</div>
+
+---
+
+## 📋 Overview
+
+Legal AI is a conversational AI chatbot built for legal Q&A. Users type legal questions into a clean chat interface and receive AI-generated responses via a `/api/chat` backend route. The app handles real-time message state, animated loading indicators with rotating states (generating → thinking → processing), and graceful error handling — making complex legal topics approachable for everyday users. Designed to scale into a full legal SaaS product.
+
+## 🚀 Category & Code Quality
+
+| Attribute | Rating |
+|-----------|--------|
+| 🏢 **Category** | 🚀 Scalable Product |
+| ⭐ **Code Quality** | ⭐⭐⭐⭐☆ (4/5) |
+| 🔥 **Completion** | ~75% |
+| 💼 **Industry Fit** | LegalTech / SaaS |
+
+## ✨ Features
+
+- ✅ Real-time chat interface with user and assistant message threads
+- ✅ Animated loading states (generating / thinking / processing) for better UX
+- ✅ `/api/chat` API route ready for AI model integration
+- ✅ Graceful error handling with user-friendly fallback messages
+- ✅ Auto-scroll to latest message on new responses
+- ✅ Responsive, accessible UI built with Tailwind CSS 4
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+|-------|-----------|
+| Frontend | Next.js 16, React 19 |
+| Language | TypeScript 5 |
+| Styling | Tailwind CSS 4 |
+| API | Next.js App Router API Routes |
+| Linting | ESLint 9 + eslint-config-next |
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 18+
+- npm or yarn
+- An AI API key (OpenAI, Anthropic, etc.) for the `/api/chat` route
+
+### Installation
 
 ```bash
+git clone https://github.com/Adarshrawat26/legal-ai
+cd legal-ai
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+> **Note:** Wire up your preferred AI provider in `app/api/chat/` to enable live responses.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📈 Roadmap — What Can Be Built Next
 
-## Learn More
+- [ ] User authentication (Clerk or NextAuth) for personalized conversation history and saved sessions
+- [ ] Document upload and analysis — drag-and-drop contracts, leases, or court filings for AI review
+- [ ] Legal domain routing — specialize responses by domain (criminal, civil, IP, employment, family law)
+- [ ] Subscription model with free tier (limited queries) and pro tier (unlimited + document analysis)
+- [ ] Lawyer referral system — connect users to verified attorneys when AI reaches the limits of safe advice
+- [ ] Citation engine — reference actual case law and statutes to back AI-generated answers
 
-To learn more about Next.js, take a look at the following resources:
+## 🤝 Contributing
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Contributions are welcome! Feel free to open issues and PRs.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+<div align="center">
+Made with ❤️ by <a href="https://github.com/Adarshrawat26">Adarshrawat26</a>
+</div>
